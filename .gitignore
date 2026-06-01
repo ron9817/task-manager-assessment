@@ -1,0 +1,461 @@
+# =============================================================================
+# PYTHON
+# =============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# IPython / Jupyter Notebook
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Ruff
+.ruff_cache/
+
+# =============================================================================
+# DJANGO
+# =============================================================================
+
+# Local settings (keep secrets out of version control)
+local_settings.py
+settings/local.py
+settings/development.py
+settings/production.py
+
+# Django secret key / environment config
+.env
+.env.*
+!.env.example
+!.env.template
+*.env
+
+# Django static and media files
+/static/
+/staticfiles/
+/media/
+/mediafiles/
+
+# Django migrations (uncomment to exclude migrations)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Django databases
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+*.db
+
+# Django cache
+cache/
+
+# Django logs
+*.log
+logs/
+log/
+
+# Django celery beat schedule
+celerybeat-schedule.db
+
+# =============================================================================
+# VIRTUAL ENVIRONMENTS
+# =============================================================================
+
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+virtualenvs/
+.conda/
+conda-env/
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+
+# Docker override files (contain local overrides, not for version control)
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.dev.yml
+docker-compose.prod.yml
+
+# Docker volume data directories
+.docker/
+
+# =============================================================================
+# ENVIRONMENT & SECRETS
+# =============================================================================
+
+# Certificates & Keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.cert
+*.crt
+*.csr
+*.cer
+secrets/
+secret/
+private/
+
+# API keys / tokens
+.api_keys
+*.token
+*.tokens
+auth.json
+
+# Cloud provider credentials
+.aws/
+.gcloud/
+.azure/
+
+# =============================================================================
+# DATABASE DUMPS & BACKUPS
+# =============================================================================
+
+*.sql
+*.dump
+*.bak
+*.backup
+backups/
+dumps/
+
+# =============================================================================
+# NODE.JS / FRONTEND (if applicable)
+# =============================================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm/
+.pnp/
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Frontend build output
+dist/
+dist-ssr/
+*.local
+
+# =============================================================================
+# IDEs & EDITORS
+# =============================================================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Neovim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+[._]*.un~
+.vim/
+
+# Emacs
+\#*\#
+.\#*
+auto-save-list
+tramp
+.dir-locals.el
+/elpa/
+/auto/
+.cask/
+.projectile
+/network-security.data
+
+# Eclipse
+.classpath
+.project
+.settings/
+.loadpath
+.recommenders
+
+# TextMate
+*.tmproj
+*.tmproject
+.tm_properties
+
+# =============================================================================
+# OPERATING SYSTEMS
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+.AppleDouble
+.LSOverride
+Icon
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+*.stackdump
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# TESTING & QA
+# =============================================================================
+
+# Test results
+test-results/
+test_results/
+junit.xml
+report.xml
+
+# Coverage artifacts
+.coverage
+coverage/
+htmlcov/
+coverage.xml
+*.lcov
+
+# Screenshot / video captures (e2e tests)
+screenshots/
+videos/
+cypress/screenshots/
+cypress/videos/
+
+# =============================================================================
+# CI / CD
+# =============================================================================
+
+# GitHub Actions local runner artifacts
+.act/
+
+# Jenkins
+.jenkins/
+
+# =============================================================================
+# TEMPORARY & MISCELLANEOUS
+# =============================================================================
+
+# Temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+.tmp/
+tmp/
+temp/
+
+# Compiled source
+*.com
+*.class
+*.dll
+*.exe
+*.o
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.tar.gz
+*.tgz
+*.tar.bz2
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Lock files
+.lock-wscript
+
+# Profiling data
+*.prof
+*.lprof
+profile/
+
+# Diagnostic reports (Node.js)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# =============================================================================
+# PROJECT SPECIFIC
+# =============================================================================
+
+# Local config overrides
+config/local/
+local/
+
+# Uploaded user files
+uploads/
+
+# Generated files
+generated/
+auto-generated/
+
+# Private fixture / seed data
+fixtures/private/
+
+# Task Manager specific
+task_manager/settings/local.py
